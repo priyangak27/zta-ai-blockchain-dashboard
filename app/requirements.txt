@@ -1,0 +1,10 @@
+flask==2.2.5
+pandas==2.2.2
+numpy==1.26.0
+scikit-learn==1.4.2
+imbalanced-learn==0.14.0
+lightgbm==4.0.0
+shap
+gunicorn==20.1.0
+requests==2.31.0
+

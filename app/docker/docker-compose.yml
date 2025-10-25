@@ -1,0 +1,20 @@
+services:
+  model:
+    build:
+      context: ..       # app/
+      dockerfile: docker/Dockerfile.model
+    environment:
+      - DATA_PATH=/app/transactions_demo.csv
+    ports:
+      - "8080:8080"
+
+  zta:
+    build:
+      context: ..       # app/
+      dockerfile: docker/Dockerfile.zta
+    ports:
+      - "8070:8070"
+      - "8090:8090"
+    depends_on:
+      - model
+

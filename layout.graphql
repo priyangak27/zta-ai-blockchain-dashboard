@@ -1,0 +1,17 @@
+fraud-nexus-demo/
+├─ data/
+│  ├─ transactions_demo.csv                 # generated earlier
+│  └─ transactions_demo_with_preds.csv
+├─ app/
+│  ├─ model_server.py                       # Flask API: loads model, returns risk score + SHAP
+│  ├─ zta_policy_engine.py                  # Flask API: enforces ZTA policies based on risk/context
+│  ├─ ledger_sim.py                         # simple append-only ledger (demo DLT)
+│  └─ run_demo.py                           # script to run a demo transaction flow
+├─ notebooks/
+│  └─ eda_and_training.ipynb                # notebook (optional)
+├─ docker/
+│  ├─ Dockerfile.model
+│  ├─ Dockerfile.zta
+│  └─ docker-compose.yml
+├─ requirements.txt
+└─ README.md
